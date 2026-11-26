@@ -1,0 +1,153 @@
+{
+    "Map/SizeTest": {
+        "height": 4300,
+        "width": 2
+    },
+    "activeFile": "world.json",
+    "expandedProjectPaths": [
+        "."
+    ],
+    "file.lastUsedOpenFilter": "Все файлы (*)",
+    "fileStates": {
+        "": {
+            "scaleInDock": 1
+        },
+        "#interior": {
+            "scaleInDock": 1
+        },
+        "basement.json": {
+            "scale": 2,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 167.5,
+                "y": 93
+            }
+        },
+        "basement.json#interior": {
+            "scaleInDock": 1
+        },
+        "forest.json": {
+            "scale": 0.75,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 553.3333333333333,
+                "y": 466.66666666666674
+            }
+        },
+        "forest.json#grass": {
+            "scaleInDock": 1
+        },
+        "forest.json#items": {
+            "scaleInDock": 0.5
+        },
+        "park.json": {
+            "scale": 0.75,
+            "selectedLayer": 3,
+            "viewCenter": {
+                "x": 550.6666666666666,
+                "y": 506.66666666666674
+            }
+        },
+        "park.json#ground": {
+            "scaleInDock": 1
+        },
+        "park.json#interior": {
+            "scaleInDock": 1
+        },
+        "park.json#nature": {
+            "scaleInDock": 1
+        },
+        "park.json#props": {
+            "scaleInDock": 1
+        },
+        "park.tmj": {
+            "scale": 0.5,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 544,
+                "y": 392
+            }
+        },
+        "park.tmj#ground": {
+            "scaleInDock": 1
+        },
+        "room.json": {
+            "scale": 2,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 192,
+                "y": 143.75
+            }
+        },
+        "room.json#interior": {
+            "scaleInDock": 1
+        },
+        "world.json": {
+            "scale": 4,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 378.25,
+                "y": 553.25
+            }
+        },
+        "world.json#grass": {
+            "scaleInDock": 1,
+            "scaleInEditor": 3
+        },
+        "world.json#ground": {
+            "scaleInDock": 0.75,
+            "scaleInEditor": 1
+        },
+        "world.json#house": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "world.json#interior": {
+            "scaleInDock": 1
+        },
+        "world.json#items": {
+            "scaleInDock": 0.75,
+            "scaleInEditor": 1
+        },
+        "world.json#tiles": {
+            "scaleInDock": 1
+        },
+        "world.tmx": {
+            "scale": 1,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 360,
+                "y": 378
+            }
+        },
+        "world.tmx#ground": {
+            "scaleInDock": 1
+        }
+    },
+    "last.imagePath": "C:/Users/Slava/Desktop/hiro-game/public/assets/sprites",
+    "map.height": 60,
+    "map.lastUsedFormat": "json",
+    "map.tileHeight": 32,
+    "map.tileWidth": 32,
+    "map.width": 60,
+    "openFiles": [
+        "world.json",
+        "park.json",
+        "room.json"
+    ],
+    "project": "hiro-world.tiled-project",
+    "recentFiles": [
+        "room.json",
+        "park.json",
+        "world.json",
+        "park.tmj",
+        "basement.json",
+        "forest.json",
+        "world.tmx"
+    ],
+    "tileset.embedInMap": true,
+    "tileset.tileSize": {
+        "height": 32,
+        "width": 32
+    }
+}

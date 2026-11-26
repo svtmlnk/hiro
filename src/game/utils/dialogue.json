@@ -1,0 +1,34 @@
+[
+  {
+    "elem": "bed",
+    "dialogues": [
+      "The bed is neatly made.",
+      "For some reason, it feels like I haven't slept in days.",
+      "Maybe just a short rest..."
+    ]
+  },
+  {
+    "elem": "flower",
+    "dialogues": [
+      "A small flower grows through the cracks.",
+      "Even here, something is still alive."
+    ]
+  },
+  {
+    "elem": "lamp",
+    "dialogues": [
+      "The lamp hums softly.",
+      "Its light flickers, but never goes out."
+    ]
+  },
+  {
+    "elem": "book",
+    "dialogues": [
+      "I still can't quite finish reading this book.",
+      "I've even forgotten what it's called.",
+      "What is it called?",
+      "«I Have No Mouth, and I Must Scream»",
+      "Sooner or later, I'll finish reading it."
+    ]
+  }
+]
