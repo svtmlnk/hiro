@@ -3,6 +3,7 @@ import parkJSON from "../assets/park.json";
 import { LAYERS, SIZES, SPRITES, TILES } from "../utils/constants";
 import { Hiro } from "../entities/hiro";
 import { MapEdgeWrap } from "../utils/mapEdgeWrap";
+import { FallingLeaves } from "../utils/fallingLeaves";
 import {
   LOCATION_SPAWNS,
   type LocationName,
@@ -21,6 +22,7 @@ export class Park extends Scene {
     | Sound.HTML5AudioSound
     | Sound.WebAudioSound;
   private edgeWrap?: MapEdgeWrap;
+  private fallingLeaves?: FallingLeaves;
 
   constructor() {
     super("Park");
@@ -105,6 +107,8 @@ export class Park extends Scene {
     this.cameras.main.setZoom(2);
     this.cameras.main.setBackgroundColor("#060606");
     this.cameras.main.fadeIn(200, 0, 0, 0);
+
+    this.fallingLeaves = new FallingLeaves(this);
 
     this.physics.world.setBounds(0, 0, map.widthInPixels, map.heightInPixels);
     this.hiro.setCollideWorldBounds(true);

@@ -51,6 +51,10 @@ export class Preloader extends Scene {
       frameWidth: SIZES.HIRO.WIDTH,
       frameHeight: SIZES.HIRO.HEIGHT,
     });
+    this.load.spritesheet(SPRITES.LEAF, "assets/sprites/leaf.png", {
+      frameWidth: 16,
+      frameHeight: 16,
+    });
     this.load.spritesheet(SPRITES.GLITCH.base, "assets/characters/glitch.png", {
       frameWidth: SIZES.GLITCH.WIDTH,
       frameHeight: SIZES.GLITCH.HEIGHT,

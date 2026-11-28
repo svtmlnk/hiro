@@ -108,14 +108,14 @@ export class World extends Scene {
     this.bedZone.body.setAllowGravity(false);
     this.bedZone.body.setImmovable(true);
 
-    this.flowerZone = this.add.zone(367, 440, 20, 40);
+    this.flowerZone = this.add.zone(368, 530, 20, 40);
     this.flowerZone.name = "flower";
     this.flowerZone.type = "object";
     this.physics.add.existing(this.flowerZone);
     this.flowerZone.body.setAllowGravity(false);
     this.flowerZone.body.setImmovable(true);
 
-    this.lampZone = this.add.zone(368, 530, 20, 40);
+    this.lampZone = this.add.zone(367, 440, 20, 40);
     this.lampZone.name = "lamp";
     this.lampZone.type = "object";
     this.physics.add.existing(this.lampZone);

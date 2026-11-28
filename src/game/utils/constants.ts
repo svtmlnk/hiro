@@ -38,6 +38,7 @@ export const LAYERS = {
 // sprite naming
 export const SPRITES = {
     HIRO: 'Hiro',
+    LEAF: 'leaf',
     GLITCH: {
         base: 'glitch',
     }
