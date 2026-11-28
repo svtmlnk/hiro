@@ -46,6 +46,7 @@ export class Preloader extends Scene {
     this.load.image(TILES.INTERIOR, "assets/sprites/interior.png");
     this.load.image(TILES.NATURE, "assets/sprites/nature.png");
     this.load.image(TILES.PROPS, "assets/sprites/props.png");
+    this.load.image(TILES.GRASS, "assets/sprites/grass.png");
     this.load.spritesheet(SPRITES.HIRO, "assets/characters/hiro.png", {
       frameWidth: SIZES.HIRO.WIDTH,
       frameHeight: SIZES.HIRO.HEIGHT,

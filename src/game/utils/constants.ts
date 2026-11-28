@@ -6,7 +6,8 @@ export const TILES = {
     ITEMS: 'items',
     HOUSE: 'house',
     NATURE: 'nature',
-    PROPS: 'props'
+    PROPS: 'props',
+    GRASS: 'grass'
 }
 
 export const SIZES = {

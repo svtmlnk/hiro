@@ -63,10 +63,26 @@ export class Park extends Scene {
       SIZES.TILES,
       SIZES.TILES,
     );
+    const tileGrassset = map.addTilesetImage(
+      parkJSON.tilesets[4].name,
+      TILES.GRASS,
+      SIZES.TILES,
+      SIZES.TILES,
+    );
 
     map.createLayer(LAYERS.GROUND, tileset, 0, 0);
-    const itemsLayer = map.createLayer(LAYERS.ITEMS, [tileItemset, tileNatureset, tilePropset], 0, 0);
-    map.createLayer(LAYERS.ITEMS_DOWN, [tilePropset, tileNatureset], 0, 0);
+    const itemsLayer = map.createLayer(
+      LAYERS.ITEMS,
+      [tileItemset, tileNatureset, tilePropset],
+      0,
+      0,
+    );
+    map.createLayer(
+      LAYERS.ITEMS_DOWN,
+      [tilePropset, tileNatureset, tileGrassset, tileItemset],
+      0,
+      0,
+    );
 
     this.hiro = new Hiro(
       this,
@@ -78,7 +94,12 @@ export class Park extends Scene {
       () => this.showLaptopScreen(),
     );
 
-    map.createLayer(LAYERS.ITEMS_UP, [tileItemset, tileNatureset, tilePropset], 0, 0);
+    map.createLayer(
+      LAYERS.ITEMS_UP,
+      [tileItemset, tileNatureset, tilePropset],
+      0,
+      0,
+    );
 
     this.cameras.main.startFollow(this.hiro);
     this.cameras.main.setZoom(2);

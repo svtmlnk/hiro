@@ -3,7 +3,7 @@
         "height": 4300,
         "width": 2
     },
-    "activeFile": "world.json",
+    "activeFile": "park.json",
     "expandedProjectPaths": [
         "."
     ],
@@ -41,12 +41,15 @@
             "scaleInDock": 0.5
         },
         "park.json": {
-            "scale": 0.75,
+            "scale": 1,
             "selectedLayer": 3,
             "viewCenter": {
-                "x": 512.6666666666667,
-                "y": 480.6666666666667
+                "x": 616,
+                "y": 451
             }
+        },
+        "park.json#grass": {
+            "scaleInDock": 1
         },
         "park.json#ground": {
             "scaleInDock": 1
@@ -83,11 +86,11 @@
             "scaleInDock": 1
         },
         "world.json": {
-            "scale": 4,
+            "scale": 1.5,
             "selectedLayer": 2,
             "viewCenter": {
-                "x": 485.125,
-                "y": 479.875
+                "x": 508.6666666666667,
+                "y": 524
             }
         },
         "world.json#grass": {
@@ -137,9 +140,9 @@
     ],
     "project": "hiro-world.tiled-project",
     "recentFiles": [
+        "world.json",
         "room.json",
         "park.json",
-        "world.json",
         "park.tmj",
         "basement.json",
         "forest.json",
