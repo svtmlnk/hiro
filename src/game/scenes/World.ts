@@ -91,7 +91,7 @@ export class World extends Scene {
     );
 
     this.music = this.sound.add("world_music", { volume: 0.2, loop: true });
-    this.music.play();
+    this.music.play({seek: 7});
     this.events.once("shutdown", () => this.music.stop());
 
     this.laptopZone = this.add.zone(593, 455, 40, 50);
